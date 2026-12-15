@@ -5,6 +5,7 @@ import sys
 from github import Github, Auth
 from github.GithubException import UnknownObjectException as GithubUnknownObjectException
 
+token = os.getenv("GITHUB_TOKEN")
 if not token:
   raise ValueError("GITHUB_TOKEN is not set") 
 g = Github(auth=Auth.Token(token))
