@@ -1,5 +1,89 @@
 [
   {
+    "name": "notifications",
+    "releases": [
+      {
+        "version": "9.0.0",
+        "release_date": "2026-12-17T13:18:46+00:00",
+        "title": "notifications 9.0.0 Released",
+        "body": "<p>Minor Updates:</p>\n<ul>\n<li>Updated translations</li>\n</ul>\n",
+        "href": "https://github.com/elementary/notifications/releases/tag/9.0.0"
+      },
+      {
+        "version": "8.1.2",
+        "release_date": "2025-11-25T23:39:58+00:00",
+        "title": "notifications 8.1.2 Released",
+        "body": "<p>Minor Updates:</p>\r\n<ul>\r\n<li>Updated translations</li>\r\n</ul>\r\n\r\n## What's Changed\r\n* X11: Avoid using present by @lenemter in https://github.com/elementary/notifications/pull/280\r\n* Make screen reader announce notifications by @danirabbit in https://github.com/elementary/notifications/pull/283\r\n* Handle \"urgency\" and \"desktop-entry\" hints in server by @lenemter in https://github.com/elementary/notifications/pull/265\r\n* Notification: create find_icon function by @danirabbit in https://github.com/elementary/notifications/pull/285\r\n\r\n**Full Changelog**: https://github.com/elementary/notifications/compare/8.1.1...8.1.2",
+        "href": "https://github.com/elementary/notifications/releases/tag/8.1.2"
+      },
+      {
+        "version": "8.1.1",
+        "release_date": "2025-11-07T15:12:35+00:00",
+        "title": "notifications 8.1.1 Released",
+        "body": "<p>Minor Updates:</p>\r\n<ul>\r\n<li>Updated translations</li>\r\n</ul>\r\n\r\n## What's Changed\r\n* Actions: Use main branch by @ryonakano in https://github.com/elementary/notifications/pull/246\r\n* Port to Gtk4 by @danirabbit in https://github.com/elementary/notifications/pull/227\r\n* MaskedImage: fix deprecated Granite styles by @danirabbit in https://github.com/elementary/notifications/pull/250\r\n* Remove no longer used libcanberra-gtk3.vapi by @ryonakano in https://github.com/elementary/notifications/pull/254\r\n* demo: Port to Gtk4 by @ryonakano in https://github.com/elementary/notifications/pull/253\r\n* Remove custom close animation by @lenemter in https://github.com/elementary/notifications/pull/252\r\n* Add background blur by @lenemter in https://github.com/elementary/notifications/pull/251\r\n* Fix meson warning and gettext ci by @lenemter in https://github.com/elementary/notifications/pull/255\r\n* Set notification window type on X11 by @lenemter in https://github.com/elementary/notifications/pull/257\r\n* Add support for notification spec 1.3 by @lenemter in https://github.com/elementary/notifications/pull/259\r\n* Use correct sound theme by @lenemter in https://github.com/elementary/notifications/pull/264\r\n* Don't set dark/light style manually by @lenemter in https://github.com/elementary/notifications/pull/268\r\n* AbstractBubble: Fix memory leak by @lenemter in https://github.com/elementary/notifications/pull/272\r\n* Move Settings object into Application class by @lenemter in https://github.com/elementary/notifications/pull/267\r\n* Move send_sound from Server to Application by @lenemter in https://github.com/elementary/notifications/pull/269\r\n* Move CloseReason to AbstractBubble by @lenemter in https://github.com/elementary/notifications/pull/270\r\n* CSS: rounder notification, flatter close button by @danirabbit in https://github.com/elementary/notifications/pull/273\r\n\r\n\r\n**Full Changelog**: https://github.com/elementary/notifications/compare/8.1.0...8.1.1",
+        "href": "https://github.com/elementary/notifications/releases/tag/8.1.1"
+      },
+      {
+        "version": "8.1.0",
+        "release_date": "2025-05-21T16:36:28+00:00",
+        "title": "notifications 8.1.0 Released",
+        "body": "<p>Minor Updates:</p>\r\n<ul>\r\n<li>Updated translations</li>\r\n</ul>\r\n\r\n## What's Changed\r\n* ISSUE_TEMPLATE: Sync with .github repository by @ryonakano in https://github.com/elementary/notifications/pull/239\r\n* Bubble: set accessible properties by @danirabbit in https://github.com/elementary/notifications/pull/240\r\n\r\n## New Contributors\r\n* @ryonakano made their first contribution in https://github.com/elementary/notifications/pull/239\r\n\r\n**Full Changelog**: https://github.com/elementary/notifications/compare/8.0.0...8.1.0",
+        "href": "https://github.com/elementary/notifications/releases/tag/8.1.0"
+      },
+      {
+        "version": "8.0.0",
+        "release_date": "2024-07-24T18:18:12+00:00",
+        "title": "notifications 8.0.0 Released",
+        "body": "<p>Minor Updates:</p>\n<ul>\n<li>Updated translations</li>\n</ul>\n",
+        "href": "https://github.com/elementary/notifications/releases/tag/8.0.0"
+      },
+      {
+        "version": "7.0.1",
+        "release_date": "2023-08-21T18:38:30+00:00",
+        "title": "notifications 7.0.1 Released",
+        "body": "<p>Block GSD \"Automatic Suspend\" notifications</p>\n<p>Minor Updates:</p>\n<ul>\n<li>Updated translations</li>\n</ul>\n",
+        "href": "https://github.com/elementary/notifications/releases/tag/7.0.1"
+      },
+      {
+        "version": "7.0.0",
+        "release_date": "2023-07-03T23:03:49+00:00",
+        "title": "notifications 7.0.0 Released",
+        "body": "<p>Block GSD \"Automatic Suspend\" notifications</p>\n<p>Increase sound and brightness notifications width to match other notifications</p>\n<p>Minor Updates:</p>\n<ul>\n<li>Updated translations</li>\n</ul>\n",
+        "href": "https://github.com/elementary/notifications/releases/tag/7.0.0"
+      },
+      {
+        "version": "6.0.3",
+        "release_date": "2022-10-26T16:56:20+00:00",
+        "title": "notifications 6.0.3 Released",
+        "body": "<p>Minor Updates:</p>\n<ul>\n<li>Updated translations</li>\n</ul>\n",
+        "href": "https://github.com/elementary/notifications/releases/tag/6.0.3"
+      },
+      {
+        "version": "6.0.2",
+        "release_date": "2022-06-09T20:42:33+00:00",
+        "title": "notifications 6.0.2 Released",
+        "body": "<p>Minor Updates:</p>\n<ul>\n<li>Fix missing icon when set from icon name</li>\n<li>Updated translations</li>\n</ul>\n",
+        "href": "https://github.com/elementary/notifications/releases/tag/6.0.2"
+      },
+      {
+        "version": "6.0.1",
+        "release_date": "2022-04-07T06:42:06+00:00",
+        "title": "notifications 6.0.1 Released",
+        "body": "<p>Minor Updates:</p>\n<ul>\n<li>Performance improvements</li>\n<li>Updated translations</li>\n</ul>\n",
+        "href": "https://github.com/elementary/notifications/releases/tag/6.0.1"
+      },
+      {
+        "version": "6.0.0",
+        "release_date": "2021-07-19T16:46:35+00:00",
+        "title": "notifications 6.0.0 Released",
+        "body": "<p>Complete rewrite:</p>\n<ul>\n<li>Support the dark style</li>\n<li>Action buttons</li>\n<li>Optional badge icons</li>\n<li>Automatically badge images with app icons</li>\n<li>Swipe away to dismiss</li>\n</ul>\n",
+        "href": "https://github.com/elementary/notifications/releases/tag/6.0.0"
+      }
+    ],
+    "new_commits": 0,
+    "default_branch": "main"
+  },
+  {
     "name": "calendar",
     "releases": [
       {
@@ -185,7 +269,7 @@
         "href": "https://github.com/elementary/calendar/releases/tag/0.4.1"
       }
     ],
-    "new_commits": 0,
+    "new_commits": 2,
     "default_branch": "main"
   },
   {
@@ -1144,7 +1228,7 @@
         "href": "https://github.com/elementary/appcenter/releases/tag/0.2"
       }
     ],
-    "new_commits": 0,
+    "new_commits": 2,
     "default_branch": "main"
   },
   {
@@ -1550,7 +1634,7 @@
         "href": "https://github.com/elementary/settings-datetime/releases/tag/0.1.2"
       }
     ],
-    "new_commits": 1,
+    "new_commits": 2,
     "default_branch": "main"
   },
   {
@@ -2544,7 +2628,7 @@
         "href": "https://github.com/elementary/mail/releases/tag/1.0.6"
       }
     ],
-    "new_commits": 0,
+    "new_commits": 1,
     "default_branch": "master"
   },
   {
@@ -6100,7 +6184,7 @@
         "href": "https://github.com/elementary/settings-system/releases/tag/0.2.2"
       }
     ],
-    "new_commits": 21,
+    "new_commits": 22,
     "default_branch": "main"
   },
   {
@@ -7164,7 +7248,7 @@
         "href": "https://github.com/elementary/settings-sharing/releases/tag/0.1.2"
       }
     ],
-    "new_commits": 17,
+    "new_commits": 19,
     "default_branch": "main"
   },
   {
@@ -8208,83 +8292,6 @@
       }
     ],
     "new_commits": 185,
-    "default_branch": "main"
-  },
-  {
-    "name": "notifications",
-    "releases": [
-      {
-        "version": "8.1.2",
-        "release_date": "2025-11-25T23:39:58+00:00",
-        "title": "notifications 8.1.2 Released",
-        "body": "<p>Minor Updates:</p>\r\n<ul>\r\n<li>Updated translations</li>\r\n</ul>\r\n\r\n## What's Changed\r\n* X11: Avoid using present by @lenemter in https://github.com/elementary/notifications/pull/280\r\n* Make screen reader announce notifications by @danirabbit in https://github.com/elementary/notifications/pull/283\r\n* Handle \"urgency\" and \"desktop-entry\" hints in server by @lenemter in https://github.com/elementary/notifications/pull/265\r\n* Notification: create find_icon function by @danirabbit in https://github.com/elementary/notifications/pull/285\r\n\r\n**Full Changelog**: https://github.com/elementary/notifications/compare/8.1.1...8.1.2",
-        "href": "https://github.com/elementary/notifications/releases/tag/8.1.2"
-      },
-      {
-        "version": "8.1.1",
-        "release_date": "2025-11-07T15:12:35+00:00",
-        "title": "notifications 8.1.1 Released",
-        "body": "<p>Minor Updates:</p>\r\n<ul>\r\n<li>Updated translations</li>\r\n</ul>\r\n\r\n## What's Changed\r\n* Actions: Use main branch by @ryonakano in https://github.com/elementary/notifications/pull/246\r\n* Port to Gtk4 by @danirabbit in https://github.com/elementary/notifications/pull/227\r\n* MaskedImage: fix deprecated Granite styles by @danirabbit in https://github.com/elementary/notifications/pull/250\r\n* Remove no longer used libcanberra-gtk3.vapi by @ryonakano in https://github.com/elementary/notifications/pull/254\r\n* demo: Port to Gtk4 by @ryonakano in https://github.com/elementary/notifications/pull/253\r\n* Remove custom close animation by @lenemter in https://github.com/elementary/notifications/pull/252\r\n* Add background blur by @lenemter in https://github.com/elementary/notifications/pull/251\r\n* Fix meson warning and gettext ci by @lenemter in https://github.com/elementary/notifications/pull/255\r\n* Set notification window type on X11 by @lenemter in https://github.com/elementary/notifications/pull/257\r\n* Add support for notification spec 1.3 by @lenemter in https://github.com/elementary/notifications/pull/259\r\n* Use correct sound theme by @lenemter in https://github.com/elementary/notifications/pull/264\r\n* Don't set dark/light style manually by @lenemter in https://github.com/elementary/notifications/pull/268\r\n* AbstractBubble: Fix memory leak by @lenemter in https://github.com/elementary/notifications/pull/272\r\n* Move Settings object into Application class by @lenemter in https://github.com/elementary/notifications/pull/267\r\n* Move send_sound from Server to Application by @lenemter in https://github.com/elementary/notifications/pull/269\r\n* Move CloseReason to AbstractBubble by @lenemter in https://github.com/elementary/notifications/pull/270\r\n* CSS: rounder notification, flatter close button by @danirabbit in https://github.com/elementary/notifications/pull/273\r\n\r\n\r\n**Full Changelog**: https://github.com/elementary/notifications/compare/8.1.0...8.1.1",
-        "href": "https://github.com/elementary/notifications/releases/tag/8.1.1"
-      },
-      {
-        "version": "8.1.0",
-        "release_date": "2025-05-21T16:36:28+00:00",
-        "title": "notifications 8.1.0 Released",
-        "body": "<p>Minor Updates:</p>\r\n<ul>\r\n<li>Updated translations</li>\r\n</ul>\r\n\r\n## What's Changed\r\n* ISSUE_TEMPLATE: Sync with .github repository by @ryonakano in https://github.com/elementary/notifications/pull/239\r\n* Bubble: set accessible properties by @danirabbit in https://github.com/elementary/notifications/pull/240\r\n\r\n## New Contributors\r\n* @ryonakano made their first contribution in https://github.com/elementary/notifications/pull/239\r\n\r\n**Full Changelog**: https://github.com/elementary/notifications/compare/8.0.0...8.1.0",
-        "href": "https://github.com/elementary/notifications/releases/tag/8.1.0"
-      },
-      {
-        "version": "8.0.0",
-        "release_date": "2024-07-24T18:18:12+00:00",
-        "title": "notifications 8.0.0 Released",
-        "body": "<p>Minor Updates:</p>\n<ul>\n<li>Updated translations</li>\n</ul>\n",
-        "href": "https://github.com/elementary/notifications/releases/tag/8.0.0"
-      },
-      {
-        "version": "7.0.1",
-        "release_date": "2023-08-21T18:38:30+00:00",
-        "title": "notifications 7.0.1 Released",
-        "body": "<p>Block GSD \"Automatic Suspend\" notifications</p>\n<p>Minor Updates:</p>\n<ul>\n<li>Updated translations</li>\n</ul>\n",
-        "href": "https://github.com/elementary/notifications/releases/tag/7.0.1"
-      },
-      {
-        "version": "7.0.0",
-        "release_date": "2023-07-03T23:03:49+00:00",
-        "title": "notifications 7.0.0 Released",
-        "body": "<p>Block GSD \"Automatic Suspend\" notifications</p>\n<p>Increase sound and brightness notifications width to match other notifications</p>\n<p>Minor Updates:</p>\n<ul>\n<li>Updated translations</li>\n</ul>\n",
-        "href": "https://github.com/elementary/notifications/releases/tag/7.0.0"
-      },
-      {
-        "version": "6.0.3",
-        "release_date": "2022-10-26T16:56:20+00:00",
-        "title": "notifications 6.0.3 Released",
-        "body": "<p>Minor Updates:</p>\n<ul>\n<li>Updated translations</li>\n</ul>\n",
-        "href": "https://github.com/elementary/notifications/releases/tag/6.0.3"
-      },
-      {
-        "version": "6.0.2",
-        "release_date": "2022-06-09T20:42:33+00:00",
-        "title": "notifications 6.0.2 Released",
-        "body": "<p>Minor Updates:</p>\n<ul>\n<li>Fix missing icon when set from icon name</li>\n<li>Updated translations</li>\n</ul>\n",
-        "href": "https://github.com/elementary/notifications/releases/tag/6.0.2"
-      },
-      {
-        "version": "6.0.1",
-        "release_date": "2022-04-07T06:42:06+00:00",
-        "title": "notifications 6.0.1 Released",
-        "body": "<p>Minor Updates:</p>\n<ul>\n<li>Performance improvements</li>\n<li>Updated translations</li>\n</ul>\n",
-        "href": "https://github.com/elementary/notifications/releases/tag/6.0.1"
-      },
-      {
-        "version": "6.0.0",
-        "release_date": "2021-07-19T16:46:35+00:00",
-        "title": "notifications 6.0.0 Released",
-        "body": "<p>Complete rewrite:</p>\n<ul>\n<li>Support the dark style</li>\n<li>Action buttons</li>\n<li>Optional badge icons</li>\n<li>Automatically badge images with app icons</li>\n<li>Swipe away to dismiss</li>\n</ul>\n",
-        "href": "https://github.com/elementary/notifications/releases/tag/6.0.0"
-      }
-    ],
-    "new_commits": 27,
     "default_branch": "main"
   },
   {
