@@ -3496,7 +3496,7 @@
         "href": "https://github.com/elementary/action-appcenter-review-parse/releases/tag/v1.0.1"
       }
     ],
-    "new_commits": 3,
+    "new_commits": 6,
     "default_branch": "main"
   },
   {
@@ -6170,7 +6170,7 @@
         "href": "https://github.com/elementary/action-appcenter-review-find-manifest/releases/tag/v1.0.1"
       }
     ],
-    "new_commits": 16,
+    "new_commits": 19,
     "default_branch": "main"
   },
   {
